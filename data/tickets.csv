@@ -1,0 +1,6 @@
+ticket_id,created_at,updated_at,user_name,user_email,issue,category,status,priority,assigned_to,resolution_notes,clarify_context,confidence_score
+TKT-806AA208,2026-05-05T11:49:54,2026-05-05T11:51:22,"om
+123456",,teams issue,Teams,Resolved,Low,System Admin,,"Q1: teams issue
+Q2: app itself crashing
+Q3: only specifis
+Q4:  yes",58.9
